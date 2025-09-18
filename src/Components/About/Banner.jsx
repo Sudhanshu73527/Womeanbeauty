@@ -29,7 +29,7 @@ function Banner() {
                 >
 
                     <div><h2>About Us</h2></div>
-                     <p><q className='testingQuote'> Frank Body is a one stop shop for all your fashion and lifestyle needs. Being India's largest e-commerce store for fashion and lifestyle products, Myntra aims at providing a hassle free and enjoyable shopping experience to shoppers across the country with the widest range of brands and products on its portal. The brand is making a conscious effort to bring the power of fashion to shoppers with an array of the latest and trendiest products available in the country </q></p>
+                     <p><q className='testingQuote'> Women's Beauty is a one stop shop for all your fashion and lifestyle needs. Being Bettiah largest e-commerce store for fashion and lifestyle products, Myntra aims at providing a hassle free and enjoyable shopping experience to shoppers across the country with the widest range of brands and products on its portal. The brand is making a conscious effort to bring the power of fashion to shoppers with an array of the latest and trendiest products available in the country </q></p>
                 </m.div>
 
 
@@ -38,14 +38,14 @@ function Banner() {
 
             <div className="welcomeSection">
 
-                <h2>Welcome to #thefrankeffect.</h2>
+                <h2>Welcome to #Women's Beauty.</h2>
                 <p>I don’t take myself too seriously but I’m serious about the right thing.
 That's why over 6 million babes have fallen in love with me.</p>
             </div>
 
             <div className="aboutMesection">
                 <div>
-                    <img src="https://static.thcdn.com/images/medium/webp/widgets/289-eu/51/original-frank-body-about-us-slot2_749w-x-561h-104951.jpg" alt="Not found" />
+                    <img src="./women8.jpg" alt="Not found" />
                 </div>
                 <div>
 
@@ -76,8 +76,8 @@ That simple, that good.</p>
                </div>
                <div>
                 <img src={oneMore} alt="Not Found" />
-                <h3>AUSTRALIAN MADE.</h3>
-                <p>It’s not my beaches that make Australia different. It’s how you feel on them: relaxed. My approach to beauty is the same.</p>
+                <h3>Indian MADE.</h3>
+                <p>It’s not my beaches that make Indian different. It’s how you feel on them: relaxed. My approach to beauty is the same.</p>
                </div>
 
             </div>

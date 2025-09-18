@@ -12,9 +12,10 @@ function BrandSection() {
 
                     <div>
                         <div>
-                            <img src="https://sunshinebeautycentre.com/wp-content/uploads/2020/08/re1-600x600.jpg" alt="Not found" />
+                            {/* <img src="https://sunshinebeautycentre.com/wp-content/uploads/2020/08/re1-600x600.jpg" alt="Not found" /> */}
+                            <img src="/women1.jpg" alt="Not found" />
                         </div>
-                        <h3>LAKME</h3>
+                        <h3>Womean's Beauty</h3>
 
                     </div>
 
@@ -23,7 +24,7 @@ function BrandSection() {
 
                     <div>
                     <div>
-                            <img src="https://ik.imagekit.io/hng/pdp/546201_2.jpg?v=1" alt="Not found" />
+                            <img src="/women2.jpg" alt="Not found" />
                         </div>
                         <h3>MAYBELLINE</h3>
                     </div>

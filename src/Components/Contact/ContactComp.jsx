@@ -21,7 +21,7 @@ function ContactComp() {
                     <div><img src={phone} alt="" /></div>
                     <div>
                         <h4>Contact</h4>
-                        <p>+91 1800 1823 5555</p>
+                        <p>+91 7352205506</p>
                     </div>
                 </div>
 
@@ -29,7 +29,7 @@ function ContactComp() {
                     <div><img src={mail} alt="" /></div>
                     <div>
                         <h4>Write us</h4>
-                        <p>help@frankbody.com</p>
+                        <p>infowomensbeauty@.com</p>
                     </div>
                 </div>
 
@@ -37,7 +37,7 @@ function ContactComp() {
                     <div><img src={location} alt="" /></div>
                     <div>
                         <h4>We are at</h4>
-                        <p>Sidney , Austrailia</p>
+                        <p>Bettiah , Bihar</p>
                     </div>
                 </div>
 

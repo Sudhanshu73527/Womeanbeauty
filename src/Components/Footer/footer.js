@@ -140,21 +140,21 @@ export let Footer = () => {
         </div>
         <div id="foooter-bottom-4">
         <hr className="seprator_line"></hr>
-            <h3 className="footer_heading">International</h3>
+            <h3 className="footer_heading">Township</h3>
                 <a href="" class="bottom-display-points-link">
-                    <div class="bottom-display-points-right">Australia</div>
+                    <div class="bottom-display-points-right">Bettiah</div>
                 </a>
                 <a href="" class="bottom-display-points-link">
-                    <div class="bottom-display-points-right">Canada</div>
+                    <div class="bottom-display-points-right">Mothihari</div>
                 </a>
-                <a href="" class="bottom-display-points-link">
+                {/* <a href="" class="bottom-display-points-link">
                     <div class="bottom-display-points-right">Rest of World</div>
+                </a> */}
+                <a href="" class="bottom-display-points-link">
+                    <div class="bottom-display-points-right">Ramnager</div>
                 </a>
                 <a href="" class="bottom-display-points-link">
-                    <div class="bottom-display-points-right">UK</div>
-                </a>
-                <a href="" class="bottom-display-points-link">
-                    <div class="bottom-display-points-right">USA</div>
+                    <div class="bottom-display-points-right">Narkatiyagang</div>
                 </a>
         </div>
         

@@ -35,7 +35,7 @@ const navigate = useNavigate();
 
                         <div className="inner" onClick={()=> handleCatClick("Perfumes")}>
                             <div className='testing'>
-                            <img src='https://www.pyd.es/content-web-pyd/media/2022/03/HALLOWEEN_Halloween-Edt_Halloween-Blue-Drop_Halloween-Magic_Social-Media-Image_1080x1080_Flowers.jpg' alt="Not found" />
+                            <img src='women5.jpg' alt="Not found" />
                             </div>
                             <h5>Perfumes</h5>
                         </div>
